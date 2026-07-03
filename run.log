@@ -1,0 +1,11 @@
+2026-07-03T12:12:31+0000 | INFO     | Job start | input=data.csv config=config.yaml output=run.log
+2026-07-03T12:12:31+0000 | INFO     | Config loaded from config.yaml
+2026-07-03T12:12:31+0000 | INFO     | Config validated | seed=42 window=5 version=v1
+2026-07-03T12:12:31+0000 | INFO     | Random seed set | seed=42
+2026-07-03T12:12:31+0000 | INFO     | Dataset loaded from data.csv | rows=10000 columns=['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-07-03T12:12:31+0000 | INFO     | Computing rolling mean | window=5
+2026-07-03T12:12:31+0000 | INFO     | Rolling mean computed | warmup_rows_excluded=4 (NaN, insufficient window)
+2026-07-03T12:12:31+0000 | INFO     | Generating binary signal | rule=close>rolling_mean
+2026-07-03T12:12:31+0000 | INFO     | Metrics summary | rows_processed=10000 signal_rate=0.4991 latency_ms=53
+2026-07-03T12:12:31+0000 | INFO     | Metrics written to metrics.json
+2026-07-03T12:12:31+0000 | INFO     | Job end | status=success
